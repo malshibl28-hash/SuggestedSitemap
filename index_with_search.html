@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>الاتحاد السعودي لكرة القدم | الرئيسية</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7f4;color:#10251b;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #e2e8e4}
+.topbar{background:#004b28;color:#fff}
+.topbar-inner{max-width:1440px;margin:auto;padding:10px 32px;display:flex;justify-content:flex-end;align-items:center;gap:28px;font-size:14px;font-weight:800}
+.portal-wrap{position:relative}.portal-menu{position:absolute;right:0;top:30px;width:220px;background:#fff;color:#10251b;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.14);padding:10px;display:none;border:1px solid #e6ece8}.portal-wrap:hover .portal-menu{display:block}
+.portal-menu a{display:block;padding:10px 12px;border-radius:10px;color:#244236}.portal-menu a:hover{background:#edf5ef;color:#006c35}
+.language-switcher{display:flex;gap:8px;border-left:1px solid rgba(255,255,255,.35);padding-left:22px}
+.navbar{max-width:1440px;margin:auto;padding:16px 32px;display:flex;align-items:center;justify-content:flex-start;gap:56px}
+.logo-box{width:64px;height:46px;border-radius:12px;background:#006c35;color:white;display:grid;place-items:center;font-weight:900;font-size:17px}
+nav{flex:1}nav ul{list-style:none;display:flex;align-items:center;justify-content:flex-start;gap:24px}nav li{position:relative}
+nav a,.nav-btn{display:block;padding:12px 14px;font-size:14px;font-weight:700;color:#10251b;border-radius:999px;cursor:pointer}
+nav a:hover,.nav-btn:hover{background:#edf5ef;color:#006c35}
+.dropdown{position:absolute;top:46px;left:0;width:280px;background:white;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.12);padding:12px;display:none;border:1px solid #e6ece8}
+li:hover .dropdown{display:block}.dropdown a{border-radius:12px;font-weight:600;padding:10px 12px;color:#244236}.dropdown a:hover{background:#edf5ef}
+.teams-dropdown,.programs-dropdown{width:340px;max-height:250px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#006c35 #edf5ef}
+.teams-dropdown::-webkit-scrollbar,.programs-dropdown::-webkit-scrollbar{width:7px}.teams-dropdown::-webkit-scrollbar-thumb,.programs-dropdown::-webkit-scrollbar-thumb{background:#006c35;border-radius:999px}
+.menu-toggle{display:none;border:none;background:#006c35;color:white;padding:10px 14px;border-radius:999px;font-weight:800;cursor:pointer}
+.hero{min-height:640px;background:linear-gradient(90deg,rgba(0,73,36,.92),rgba(0,108,53,.62)),url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=80");background-size:cover;background-position:center;color:white;display:flex;align-items:flex-end}
+.hero-content{max-width:1440px;margin:auto;padding:80px 32px;width:100%}.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:18px}
+h1{max-width:780px;font-size:clamp(42px,7vw,86px);line-height:.95;letter-spacing:-3px;margin-bottom:24px}.hero p{max-width:620px;font-size:19px;color:#eef7f1;margin-bottom:32px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}.btn{padding:14px 22px;border-radius:999px;font-weight:800;display:inline-block;border:none;cursor:pointer}.btn-primary{background:#fff;color:#006c35}.btn-secondary{border:1px solid rgba(255,255,255,.45);color:white}
+section{max-width:1440px;margin:auto;padding:70px 32px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+h2{font-size:clamp(30px,4vw,52px);line-height:1;letter-spacing:-1.5px}.section-head p{max-width:520px;color:#52675d}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:26px;overflow:hidden;border:1px solid #e3eae5;transition:.25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.card-img{height:230px;background-size:cover;background-position:center}.card-body{padding:24px}.tag{color:#006c35;font-size:12px;font-weight:900;text-transform:uppercase;margin-bottom:10px}.card h3{font-size:24px;line-height:1.15;margin-bottom:10px}.card p{color:#61736a;font-size:15px}
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.news-main{min-height:420px}
+.page-hero{background:#07160f;color:white}.page-hero-inner{max-width:1440px;margin:auto;padding:90px 32px;background:linear-gradient(90deg,rgba(7,22,15,.95),rgba(0,108,53,.55)),url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=80");background-size:cover;background-position:center;border-radius:0 0 34px 34px}.page-hero h1{font-size:clamp(46px,7vw,88px)}
+.tournament-page{background:#07160f;color:white}
+.tournament-layout{max-width:1440px;margin:auto;padding:60px 32px;display:block}
+.tournament-content{display:grid;gap:28px;width:100%;max-width:none;margin:0}
+.tournament-block{background:#10251b;border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:30px}.tournament-block p{color:#c9d7cf}
+.data-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}.data-card{background:#0b1c14;border-radius:18px;padding:20px;border:1px solid rgba(255,255,255,.1)}.data-card strong{font-size:26px;color:#fff}
+.shots-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.shot{height:170px;border-radius:18px;background-size:cover;background-position:center}
+.calendar-strip{display:flex;gap:14px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:thin;scrollbar-color:#006c35 #22382c}.match-card{min-width:250px;background:#0b1c14;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px}.match-date{color:#8ee2ad;font-weight:900;font-size:13px;margin-bottom:10px}.teams{font-weight:900;font-size:18px}.venue{color:#b9c9c0;font-size:13px;margin-top:8px}
+.standings{width:100%;border-collapse:collapse;margin-top:18px}.standings th,.standings td{padding:14px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left}.standings th{color:#8ee2ad}
+footer{background:#07160f;color:white;padding:56px 32px 28px}.footer-inner{max-width:1440px;margin:auto;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:36px}footer h4{margin-bottom:14px;font-size:16px}footer a{display:block;color:#b9c9c0;margin-bottom:9px;font-size:14px}footer p{color:#b9c9c0;max-width:420px}.copyright{max-width:1440px;margin:36px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);color:#8fa79a;font-size:13px}
+@media(max-width:960px){nav{flex:initial}.topbar-inner{justify-content:flex-start;overflow-x:auto;padding:10px 18px;gap:18px}.menu-toggle{display:block}nav{position:absolute;top:104px;left:16px;right:16px;background:white;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.16);display:none;padding:12px}nav.active{display:block}nav ul{flex-direction:column;align-items:stretch}.dropdown{position:static;width:100%;box-shadow:none;display:block;border:none;padding:4px 0 8px 14px}.teams-dropdown,.programs-dropdown{width:100%;max-height:230px;overflow-y:auto}.grid,.news-grid,.footer-inner,.data-grid,.shots-grid{grid-template-columns:1fr}.section-head{flex-direction:column;align-items:flex-start}.hero{min-height:560px}}
+
+/* RTL Arabic adjustments */
+html{direction:rtl}
+body{direction:rtl;text-align:right}
+.topbar-inner{justify-content:flex-end}
+.portal-menu{left:0;right:auto}
+.language-switcher{border-right:1px solid rgba(255,255,255,.35);border-left:0;padding-right:22px;padding-left:0}
+.navbar{justify-content:flex-start;gap:40px}
+nav{flex:1}
+nav ul{justify-content:flex-start;gap:18px}
+.dropdown{right:0;left:auto;text-align:right}
+.card-body,.section-head,.tournament-block{text-align:right}
+.standings th,.standings td{text-align:right}
+@media(max-width:960px){nav{flex:initial}}
+
+/* FIFA-style nested dropdown for competitions */
+.dropdown .has-submenu {
+  position: relative;
+}
+
+.dropdown .submenu-trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  padding: 10px 12px;
+  color: #244236;
+  cursor: pointer;
+}
+
+.dropdown .submenu-trigger:hover {
+  background: #edf5ef;
+  color: #006c35;
+}
+
+.dropdown .submenu-panel {
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 310px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.12);
+  padding: 12px;
+  border: 1px solid #e6ece8;
+  display: none;
+  max-height: 310px;
+  overflow-y: auto;
+  z-index: 1001;
+}
+
+.dropdown .has-submenu:hover .submenu-panel {
+  display: block;
+}
+
+@media(max-width:960px) {
+  .dropdown .submenu-panel {
+    position: static;
+    display: block;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+    padding: 4px 0 8px 14px;
+    max-height: 260px;
+  }
+}
+
+
+.header-search{
+  display:flex;
+  align-items:center;
+}
+.header-search input{
+  width:180px;
+  padding:10px 16px;
+  border:1px solid #d9e3dc;
+  border-radius:999px;
+  font-family:inherit;
+  font-size:14px;
+  outline:none;
+  background:#fff;
+}
+.header-search input:focus{
+  border-color:#006c35;
+  box-shadow:0 0 0 3px rgba(0,108,53,.12);
+}
+
+</style></head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a href="#">SAFF+</a>
+      <a href="#">SAFF Fans</a>
+      <div class="portal-wrap">
+        <span>البوابات ▾</span>
+        <div class="portal-menu">
+          <a href="#">MySafe</a>
+          <a href="#">SafeCloud</a>
+          <a href="#">SafeRefereeing</a>
+        </div>
+      </div>
+      <a href="#" class="login-link">تسجيل الدخول</a>
+      <div class="language-switcher">🌐 العربية ▾</div>
+    </div>
+  </div>
+  <div class="navbar">
+    <a href="index.html" class="logo"><div class="logo-box">SAFF</div></a>
+    <button class="menu-toggle" onclick="toggleMenu()">القائمة</button>
+    <nav id="mainNav">
+      
+<ul>
+<li><span class="nav-btn">عن الاتحاد</span><div class="dropdown"><a href="#">دور الاتحاد</a><a href="#">مجلس الإدارة</a><a href="#">الجمعية العمومية</a><a href="#">اللجان</a><a href="#">تاريخ الإنجازات</a><a href="#">اتصل بنا</a></div></li>
+
+<li><span class="nav-btn">المنتخبات</span><div class="dropdown teams-dropdown"><a href="#">منتخبات الرجال</a><a href="#">منتخبات السيدات</a><a href="#">منتخبات الصالات</a><a href="#">منتخبات الشاطئية</a><a href="#">منتخب الكرة الإلكترونية</a></div></li>
+
+<li><span class="nav-btn">المسابقات</span><div class="dropdown">
+  <div class="has-submenu">
+    <div class="submenu-trigger">مسابقات الرجال <span>›</span></div>
+    <div class="submenu-panel">
+      <a href="#">كأس خادم الحرمين الشريفين</a>
+      <a href="#">كأس السوبر السعودي</a>
+      <a href="https://www.spl.com.sa/ar" target="_blank">دوري الدرجة الممتازة</a>
+      <a href="https://fdl.sa/" target="_blank">دوري الدرجة الأولى</a>
+      <a href="#">دوري الدرجة الثانية</a>
+      <a href="#">دوري الدرجة الثالثة</a>
+      <a href="#">دوري الدرجة الرابعة</a>
+      <a href="#">الفئات السنية</a>
+    </div>
+  </div>
+  <a href="#">مسابقات السيدات</a>
+  <a href="#">مسابقات الصالات والشاطئية</a>
+</div></li>
+
+<li><span class="nav-btn">الأندية</span><div class="dropdown"><a href="#">أندية الدرجة الممتازة</a><a href="#">أندية الدرجة الأولى</a><a href="#">أندية الدرجة الثانية</a><a href="#">أندية الدرجة الثالثة</a><a href="#">أندية الدرجة الرابعة</a></div></li>
+
+<li><a href="#">الروزنامة</a></li>
+
+<li><span class="nav-btn">التطوير</span><div class="dropdown programs-dropdown"><a href="#">الصندوق السعودي لتنمية كرة القدم</a><a href="#">برامج الاتحاد</a><a href="#">المنشآت والمراكز الفنية</a><a href="#">الأكاديميات والأندية الخاصة - التسجيل والاعتماد</a></div></li>
+
+<li><span class="nav-btn">الأخبار والوسائط</span><div class="dropdown"><a href="#">مركز الأخبار</a><a href="#">مكتبة الصور</a></div></li>
+
+<li><span class="nav-btn">الخدمات</span><div class="dropdown"><a href="#">الاعتماد الإعلامي</a><a href="#">دفع الغرامات</a><a href="#">العناية بالعملاء SafeCare</a><a href="#">الأسئلة الشائعة</a><a href="#">تطبيقات الاتحاد</a></div></li>
+
+<li><a href="https://saudi2034.com.sa/" target="_blank">السعودية 2034</a></li>
+<li class="header-search"><input type="search" placeholder="بحث..."></li>
+</ul>
+
+</nav>
+  </div>
+</header>
+
+
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">بيت كرة القدم السعودية</span>
+      <h1>نصنع مستقبل كرة القدم في السعودية</h1>
+      <p>تابع أخبار المنتخبات والمسابقات وبرامج التطوير وآخر التحديثات الرسمية من الاتحاد السعودي لكرة القدم.</p>
+      <div class="btn-row"><a href="#" class="btn btn-primary">استكشف الاتحاد</a><a href="#" class="btn btn-secondary">آخر الأخبار</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>أبرز المستجدات</h2><p>أحدث الأخبار والإعلانات والقصص من كرة القدم السعودية.</p></div>
+    <div class="grid">
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=900&q=80');"></div><div class="card-body"><div class="tag">المنتخبات</div><h3>الأخضر يستعد للاستحقاقات القادمة</h3><p>ملخص تجريبي لأخبار المنتخبات والاستعدادات للمباريات.</p></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80');"></div><div class="card-body"><div class="tag">المسابقات</div><h3>دوري روشن</h3><p>المسابقة الكروية الأبرز في المملكة العربية السعودية.</p><br><a href="roshn-league.html" class="btn btn-primary" style="background:#006c35;color:#fff">استكشف المسابقة</a></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&q=80');"></div><div class="card-body"><div class="tag">التطوير</div><h3>برامج التطوير تدعم الجيل القادم</h3><p>ملخص تجريبي لبرامج الاتحاد وتطوير كرة القدم.</p></div></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>الأخبار والوسائط</h2><p>تحديثات صحفية، علاقات إعلامية، تغطية المباريات، وإعلانات رسمية.</p></div>
+    <div class="news-grid">
+      <article class="card news-main"><div class="card-img" style="height:300px;background-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1100&q=80');"></div><div class="card-body"><div class="tag">مركز الأخبار</div><h3>عنوان تجريبي لإعلان رسمي من الاتحاد</h3><p>يمكن استخدام هذا القسم لعرض أهم خبر أو إعلان بارز.</p></div></article>
+      <div class="grid" style="grid-template-columns:1fr;"><article class="card"><div class="card-body"><div class="tag">العلاقات الإعلامية</div><h3>معلومات التواصل والاعتماد الإعلامي</h3><p>محتوى تجريبي لتفاصيل العلاقات الإعلامية.</p></div></article><article class="card"><div class="card-body"><div class="tag">اللوائح والأنظمة</div><h3>الوثائق الرسمية ولوائح كرة القدم</h3><p>محتوى تجريبي للوائح والأنظمة والوثائق الرسمية.</p></div></article></div>
+    </div>
+  </section>
+</main>
+
+
+<footer>
+  <div class="footer-inner">
+    <div><h4>الاتحاد السعودي لكرة القدم</h4><p>هيكل موقع حديث مستوحى من مواقع اتحادات كرة القدم العالمية.</p></div>
+    <div><h4>استكشف</h4><a href="#">عن الاتحاد</a><a href="#">المنتخبات</a><a href="#">التطوير</a></div>
+    <div><h4>المسابقات</h4><a href="roshn-league.html">دوري روشن</a><a href="#">اللوائح والأنظمة</a></div>
+    <div><h4>الإعلام</h4><a href="#">مركز الأخبار</a><a href="#">مكتبة الصور</a></div>
+  </div>
+  <div class="copyright">© 2026 الاتحاد السعودي لكرة القدم. موقع تجريبي.</div>
+</footer>
+<script>function toggleMenu(){document.getElementById("mainNav").classList.toggle("active")}</script>
+
+</body></html>
